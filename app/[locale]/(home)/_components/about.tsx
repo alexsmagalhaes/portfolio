@@ -1,4 +1,6 @@
-import { useIntlayer } from "next-intlayer/server";
+import type { ReactNode } from "react";
+
+import { useIntlayer, useLocale } from "next-intlayer/server";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -8,6 +10,7 @@ import Image1 from "@/app/_assets/images/home/about-bg.svg";
 import { Container } from "@/app/_components/container";
 import { URLS_ACTIONS } from "@/app/constants/urls-action";
 import { Button } from "@/components/ui/button";
+import { pick, type Profile } from "@/lib/profiles";
 import { cn } from "@/lib/utils";
 
 import { Tag } from "./tag";
@@ -41,8 +44,12 @@ export function ExperienceItem({
   );
 }
 
-export function About() {
+export function About({ profile }: Readonly<{ profile?: Profile }>) {
   const content = useIntlayer("home-about");
+  const { locale } = useLocale();
+  const description: ReactNode[] =
+    pick(profile?.about?.description, locale) ?? content.description;
+  const stack: ReactNode[] = profile?.about?.stack ?? content.stack;
 
   return (
     <section
@@ -63,10 +70,10 @@ export function About() {
           <div>
             <h2 className="mb-between-title-text h3">{content.heading}</h2>
             <div>
-              {content.description.map((paragraph, index) => (
+              {description.map((paragraph, index) => (
                 <span key={index}>
                   {paragraph}
-                  {index < content.description.length - 1 && (
+                  {index < description.length - 1 && (
                     <>
                       <br />
                       <br />
@@ -76,7 +83,6 @@ export function About() {
               ))}
             </div>
           </div>
-
           <div className="gap-between-blocks-xsmall grid md:grid-cols-2">
             <Image
               className="rounded-sm"
@@ -95,7 +101,6 @@ export function About() {
               width={646}
             />
           </div>
-
           <div>
             <div className="mb-between-blocks-xsmall text-base">
               {content.certificationsLabel}
@@ -110,20 +115,18 @@ export function About() {
               />
             ))}
           </div>
-
           <div>
             <div className="mb-between-blocks-xsmall text-base">
               {content.stackLabel}
             </div>
             <div className="gap-between-blocks-tiny flex flex-wrap">
-              {content.stack.map((item, index) => (
+              {stack.map((item, index) => (
                 <Tag key={index} variant="gray">
                   {item}
                 </Tag>
               ))}
             </div>
           </div>
-
           <div>
             <div className="mb-between-blocks-xsmall text-base">
               {content.experiencesLabel}
@@ -138,7 +141,6 @@ export function About() {
               />
             ))}
           </div>
-
           <div className="gap-between-buttons flex">
             <Button asChild>
               <Link href={URLS_ACTIONS.WHATSAPP} target="_blank">

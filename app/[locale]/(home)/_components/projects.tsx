@@ -2,10 +2,11 @@ import { useIntlayer } from "next-intlayer/server";
 
 import { Container } from "@/app/_components/container";
 import { PROJECTS_ASSETS } from "@/app/constants/projects-assets";
+import { getProjectOrder, type Profile } from "@/lib/profiles";
 
 import { ProjectsGrid } from "./projects-grid";
 
-export function Projects() {
+export function Projects({ profile }: Readonly<{ profile?: Profile }>) {
   const content = useIntlayer("home-projects");
 
   return (
@@ -20,9 +21,9 @@ export function Projects() {
         </div>
 
         <ProjectsGrid
-          items={content.items.map((item, index) => ({
+          items={getProjectOrder(profile).map((index) => ({
             ...PROJECTS_ASSETS[index],
-            projectName: item.projectName.value,
+            projectName: content.items[index].projectName.value,
           }))}
           showLessLabel={content.showLess.value}
           showMoreLabel={content.showMore.value}

@@ -1,0 +1,130 @@
+{
+  "webflow": {
+    "metadata": {
+      "title": {
+        "pt-BR": "Alex Magalhães - Desenvolvedor Webflow 👋",
+        "en": "Alex Magalhães - Webflow Developer 👋"
+      },
+      "description": {
+        "pt-BR": "Desenvolvedor Webflow com foco em Client First, CMS, SEO e integrações para sites rápidos e fáceis de manter.",
+        "en": "Webflow developer focused on Client First, CMS, SEO and integrations for fast, maintainable websites."
+      }
+    },
+    "header": {
+      "tag": {
+        "pt-BR": "👋👇 Desenvolvedor Webflow",
+        "en": "👋👇 Webflow Developer"
+      },
+      "heading": {
+        "pt-BR": "Crio sites em Webflow rápidos, escaláveis e prontos para converter",
+        "en": "I build fast, scalable Webflow sites that are ready to convert"
+      },
+      "description": {
+        "pt-BR": "Do design ao deploy: Client First, CMS, SEO local, metrificação e integrações com serviços de terceiros.",
+        "en": "From design to deploy: Client First, CMS, local SEO, analytics and third-party integrations."
+      }
+    },
+    "about": {
+      "description": {
+        "pt-BR": [
+          "Desenvolvo sites em Webflow do design ao deployment, com foco em performance, SEO e facilidade de manutenção pelo time de marketing.",
+          "Aplico Client First, CMS estruturado, interações e integrações via código customizado quando o no-code não basta.",
+          "Curso Ciência da Computação, o que me permite ir além do visual e resolver problemas técnicos complexos dentro do Webflow."
+        ],
+        "en": [
+          "I build Webflow sites from design to deployment, focused on performance, SEO and ease of maintenance for marketing teams.",
+          "I apply Client First, structured CMS, interactions and custom-code integrations when no-code isn't enough.",
+          "I'm studying Computer Science, which lets me go beyond the visuals and solve complex technical problems inside Webflow."
+        ]
+      },
+      "stack": [
+        "WEBFLOW",
+        "CLIENT FIRST",
+        "CMS",
+        "JAVASCRIPT",
+        "HTML",
+        "CSS",
+        "TAG MANAGER",
+        "ANALYTICS",
+        "UI UX DESIGN",
+        "REACT",
+        "NEXT JS"
+      ]
+    },
+    "projects": [
+      "casa-teca",
+      "ibf",
+      "serrao-de-castro",
+      "kilombo-villas"
+    ]
+  },
+  "frontend": {
+    "metadata": {
+      "title": {
+        "pt-BR": "Alex Magalhães - Dev. front-end 👋",
+        "en": "Alex Magalhães - Front-end Dev 👋"
+      }
+    },
+    "header": {
+      "tag": {
+        "pt-BR": "👋👇 Dev. front-end",
+        "en": "👋👇 Front-end Dev"
+      },
+      "heading": {
+        "pt-BR": "Construo interfaces performáticas, acessíveis e bem estruturadas",
+        "en": "I build performant, accessible and well-structured interfaces"
+      },
+      "description": {
+        "pt-BR": "React, Next JS e TypeScript com foco em UX, design systems, i18n e performance.",
+        "en": "React, Next JS and TypeScript focused on UX, design systems, i18n and performance."
+      }
+    },
+    "about": {
+      "stack": [
+        "REACT",
+        "NEXT JS",
+        "TYPESCRIPT",
+        "TAILWIND CSS",
+        "HTML",
+        "CSS",
+        "JAVASCRIPT",
+        "ZUSTAND",
+        "UI UX DESIGN",
+        "WEBFLOW",
+        "CI/CD"
+      ]
+    },
+    "projects": [
+      "rede-de-mar",
+      "truiv",
+      "kilombo-villas",
+      "cotaindie"
+    ]
+  },
+  "fullstack": {
+    "header": {
+      "tag": {
+        "pt-BR": "👋👇 Dev. fullstack",
+        "en": "👋👇 Fullstack Dev"
+      }
+    },
+    "about": {
+      "stack": [
+        "TYPESCRIPT",
+        "NEXT JS",
+        "REACT",
+        "NODE JS",
+        "NEST JS",
+        "EXPRESS",
+        "POSTGRESQL",
+        "SUPABASE",
+        "CI/CD"
+      ]
+    },
+    "projects": [
+      "cotaindie",
+      "rede-de-mar",
+      "truiv"
+    ]
+  }
+}
