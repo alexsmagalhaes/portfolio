@@ -9,6 +9,7 @@ import { URLS_ACTIONS } from "../constants/urls-action";
 import { Container } from "./container";
 import { NavbarLink } from "./navbar-link";
 import { NavbarLocaleSwitcher } from "./navbar-locale-switcher";
+import { ProfileLink } from "./profile-link";
 
 export function Navbar() {
   const content = useIntlayer("navbar");
@@ -39,14 +40,14 @@ export function Navbar() {
   return (
     <nav className="bg-bg-theme-1 border-border-default sticky top-0 z-40 flex max-h-16 items-center border-b py-4">
       <Container className="gap-between-blocks-large flex grid-cols-3 items-center justify-between lg:grid">
-        <Link
+        <ProfileLink
           className="text-lg leading-none whitespace-nowrap text-white/50"
           href="/"
         >
           <span>
             &lt; <span className="text-white">AlexMagalhaes</span> /&gt;
           </span>
-        </Link>
+        </ProfileLink>
 
         <div className="gap-between-blocks-medium hidden items-center justify-center lg:flex">
           {ITEMS.map((item, index) => (

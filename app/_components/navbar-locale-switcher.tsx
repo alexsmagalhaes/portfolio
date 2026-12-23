@@ -3,6 +3,7 @@
 import { getLocalizedUrl } from "intlayer";
 import { useLocale } from "next-intlayer";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useRouter } from "next/navigation";
 
 import { cn } from "@/lib/utils";
@@ -16,6 +17,8 @@ export function NavbarLocaleSwitcher() {
   const { locale, pathWithoutLocale, availableLocales, setLocale } =
     useLocale();
   const router = useRouter();
+  const role = useSearchParams().get("role");
+  const query = role ? `?role=${encodeURIComponent(role)}` : "";
 
   return (
     <div className="gap-inner-gap flex items-center text-xs uppercase">
@@ -28,7 +31,7 @@ export function NavbarLocaleSwitcher() {
           )}
           replace
           aria-current={locale === localeItem ? "page" : undefined}
-          href={getLocalizedUrl(pathWithoutLocale, localeItem)}
+          href={`${getLocalizedUrl(pathWithoutLocale, localeItem)}${query}`}
           onClick={() => {
             setLocale(localeItem);
             router.refresh();
